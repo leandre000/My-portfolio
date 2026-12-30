@@ -22,3 +22,13 @@ dist-ssr
 *.sln
 *.sw?
 config.bat
+
+.env
+.env.*
+!.env.example
+.tmp/
+.cache/
+.vite/
+coverage/
+.vercel/
+.netlify/
